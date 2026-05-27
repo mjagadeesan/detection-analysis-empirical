@@ -1,0 +1,59 @@
+# seed=2 judge=gpt-5-nano-2025-08-07 year=2022
+# rise=1.5 fall=0.95 max_sign_changes=4
+
+Rise-and-fall style words (27):
+  additionally
+  addressing
+  advanced
+  advancements
+  capabilities
+  challenges
+  crucial
+  delves
+  effectively
+  encompassing
+  enhance
+  enhancing
+  ensuring
+  facilitating
+  innovative
+  insights
+  integrating
+  intricate
+  leveraging
+  notably
+  potential
+  rag
+  showcasing
+  significant
+  underscore
+  underscores
+  underscoring
+
+Non rise-and-fall style words (26):
+  achieving
+  across
+  address
+  comprehensive
+  editing
+  enabling
+  enhances
+  findings
+  highlighting
+  https
+  integrates
+  introduce
+  introduces
+  leverages
+  many
+  offering
+  one
+  particularly
+  pivotal
+  proposed
+  show
+  struggle
+  thereby
+  used
+  various
+  within
